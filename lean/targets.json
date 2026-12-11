@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-062407-DF43-DivisibilityAndFrobeniusTypeCongruencesForCoefficientsOfPowersO",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $U\\in\\mathbb Z[[t]]$ (any constant term) and $c(n,k)=[t^k]U(t)^n$ for $n\\ge1$, $k\\ge0$. For every prime $p$ (including $p=2$): $n\\mid k\\,c(n,k)$, and $c(pn,pk)\\equiv c(n,k)\\pmod{p^{v_p(n)+1}}$, where $v_p$ is the $p$-adic valuation.",
+          "title": "Divisibility and Frobenius-type congruences for coefficients of powers of a series",
+          "value": "For the series one plus the variable, the coefficients are the binomial coefficients, and one gets the classical congruence stating that the binomial coefficient with both indices multiplied by a prime is congruent to the original binomial coefficient. These unpowered congruences are the input from which the powered lemma and all integrality results are derived.\n\nThe proof uses the congruence modulo a prime between the series raised to that prime and the series evaluated at the variable raised to that prime, and the lifting principle that two series congruent modulo some power of a prime remain congruent, after both are raised to that prime, modulo the next higher power of the prime, applied iteratively to compare the coefficient of degree equal to the prime times the column index in the power of the series with exponent the prime times the row index with the coefficient of degree equal to the column index in the power of the series with exponent the row index. The divisibility of the column index times the coefficient by the row index comes from differentiating the series raised to the row index."
+        },
+        "zh": {
+          "statement": "设 $U\\in\\mathbb Z[[t]]$（常数项任意），对 $n\\ge1$、$k\\ge0$ 令 $c(n,k)=[t^k]U(t)^n$。则对每个素数 $p$（含 $p=2$）：$n\\mid k\\,c(n,k)$，且 $c(pn,pk)\\equiv c(n,k)\\pmod{p^{v_p(n)+1}}$，其中 $v_p$ 为 $p$-进赋值。",
+          "title": "级数幂系数的整除性与 Frobenius 型同余",
+          "value": "取级数为一加变量时，系数就是二项式系数，得到经典同余：两个指标同乘一个素数后的二项式系数与原二项式系数同余。这些无幂次的同余是推出幂次引理及全部整性结果的输入。\n\n证明利用如下同余：级数的素数次幂与把变量换成其素数次幂后的级数模该素数同余；以及提升原理：两个级数模素数的某个幂同余，则它们的素数次幂模高一次的素数幂同余。反复使用这一原理，以比较级数的（素数乘行指标）次幂中变量的（素数乘列指标）次项系数与级数的行指标次幂中变量的列指标次项系数。整除性（行指标整除列指标与系数之积）则来自对级数的行指标次幂求导。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 92–96",
+        "path": "README.md",
+        "prior_credit": "Reproved by Haobo Ma and Wenlin Zhang. The paper states that it also follows from Moree's Witt-transform integrality (2003, Theorem 4(2)) and Gossow's coefficient-array example (2024, Example 3.4).",
+        "revision": "e4f99b630be9d84b1d4eba3dfad97c225d6537cf",
+        "sha256": "6af09846b7421ec14623e92338cf38c4b34be26e62b9be199f61da458af5b517"
+      },
+      "state": "preparing",
+      "target_digest": "0655e62f129f3a850ffa269129f46f393dc475261fa914f1dd009361c03551a6"
+    }
+  }
 }
