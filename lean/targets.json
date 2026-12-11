@@ -24,6 +24,30 @@
           "value": "取级数为一加变量时，系数就是二项式系数，得到经典同余：两个指标同乘一个素数后的二项式系数与原二项式系数同余。这些无幂次的同余是推出幂次引理及全部整性结果的输入。\n\n证明利用如下同余：级数的素数次幂与把变量换成其素数次幂后的级数模该素数同余；以及提升原理：两个级数模素数的某个幂同余，则它们的素数次幂模高一次的素数幂同余。反复使用这一原理，以比较级数的（素数乘行指标）次幂中变量的（素数乘列指标）次项系数与级数的行指标次幂中变量的列指标次项系数。整除性（行指标整除列指标与系数之积）则来自对级数的行指标次幂求导。"
         }
       },
+      "review": {
+        "boundary_cases": "$k=0$ included (divisibility trivial since $k c=0$). $U$ with arbitrary constant term included. $p=2$ included.",
+        "correspondence": {
+          "conclusion": "$n\\mid k\\,c(n,k)$ and $c(pn,pk)\\equiv c(n,k)\\pmod{p^{v_p(n)+1}}$.",
+          "correspondence": "`U` ranges over all of ℤ[[t]] with no constant-term condition, matching 'For U∈ℤ[[t]]'. The statement assumes n≥1 and p prime. Both conclusions, `(n:ℤ) ∣ k * coeff k (U^n)` and `coeff (p*k) (U^(p*n)) ≡ coeff k (U^n) [ZMOD p^(padicValNat p n + 1)]`, are the source's (div) and (lift) verbatim. `padicValNat p n` is v_p(n) for n≥1.",
+          "definitions": "$c(n,k)=[t^k]U(t)^n$; $v_p$ is the $p$-adic valuation.",
+          "hypotheses": "$U$ has integer coefficients; $n\\ge1$; $p$ prime.",
+          "reviewer": "site-review-Nin4zftr_QNY2miImetxByBO449uiqMwqQ68L1G6tlY",
+          "scope": "Original curated target direct-61eef8d07781d3572e336665 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $U\\in\\mathbb Z[[t]]$ (any constant term) and $c(n,k)=[t^k]U(t)^n$ for $n\\ge1$, $k\\ge0$. For every prime $p$ (including $p=2$): $n\\mid k\\,c(n,k)$, and $c(pn,pk)\\equiv c(n,k)\\pmod{p^{v_p(n)+1}}$, where $v_p$ is the $p$-adic valuation."
+        },
+        "dependencies": "$U(t)^p\\equiv U(t^p)\\pmod p$ and the lifting $V\\equiv W\\pmod{p^r}\\Rightarrow V^p\\equiv W^p\\pmod{p^{r+1}}$.",
+        "domains": "$U\\in\\mathbb Z[[t]]$ (no condition on the constant term), $n\\ge1$, $k\\ge0$ integers, $p$ prime.",
+        "evidence": {
+          "audit_sha256": "73a552786b5af31275ee0d7e3abd390f4612b0f454b7b6c4ac8ba8ee23c1b704",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2877e7e92f9ca86dc258ad5a1fa795a70a2c5a27e826853caf26ea065faef821"
+        },
+        "nonvacuity": "Any $U$, e.g. $U=1+t$ gives $c(n,k)=\\binom nk$, the classical congruence $\\binom{pn}{pk}\\equiv\\binom nk$.",
+        "preparer": "site-publication-e4f99b630be9d84b1d4eba3dfad97c225d6537cf",
+        "reviewer": "site-review-Nin4zftr_QNY2miImetxByBO449uiqMwqQ68L1G6tlY",
+        "source_sha256": "6af09846b7421ec14623e92338cf38c4b34be26e62b9be199f61da458af5b517",
+        "target_digest": "0655e62f129f3a850ffa269129f46f393dc475261fa914f1dd009361c03551a6"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "e4f99b630be9d84b1d4eba3dfad97c225d6537cf",
         "sha256": "6af09846b7421ec14623e92338cf38c4b34be26e62b9be199f61da458af5b517"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0655e62f129f3a850ffa269129f46f393dc475261fa914f1dd009361c03551a6"
     }
   }
